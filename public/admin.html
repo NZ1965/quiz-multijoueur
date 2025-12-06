@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin - Quiz Multijoueur</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="app-body">
+  <div class="app-container">
+    <header class="app-header">
+      <h1>Interface Admin</h1>
+      <p>Créez une partie, lancez les questions et suivez les résultats en temps réel.</p>
+    </header>
+
+    <main class="app-main admin-layout">
+      <section class="card">
+        <div class="card-header">
+          <h2>Création de la partie</h2>
+        </div>
+        <div class="card-body">
+          <button id="createGame" class="btn btn-primary">Créer une nouvelle partie</button>
+          <p class="game-code-label">Code de la partie :</p>
+          <div class="game-code-box" id="gameCode">—</div>
+          <p class="hint">Partagez ce code avec les joueurs pour qu’ils rejoignent.</p>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>Joueurs connectés</h2>
+        </div>
+        <div class="card-body">
+          <ul id="players" class="list list-players"></ul>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="card-header">
+          <h2>Contrôle du quiz</h2>
+        </div>
+        <div class="card-body">
+          <label for="qIndex" class="label">Index de la question</label>
+          <input id="qIndex" type="number" min="0" class="input" placeholder="0 pour la 1ère question" />
+          <button id="startQ" class="btn btn-accent">Lancer cette question</button>
+
+          <button id="showResults" class="btn btn-secondary btn-inline">
+            Afficher les résultats de la question en cours
+          </button>
+        </div>
+      </section>
+
+      <section class="card card-wide">
+        <div class="card-header">
+          <h2>Résultats de la question</h2>
+        </div>
+        <div class="card-body">
+          <div id="questionTitle" class="question-title"></div>
+          <div id="resultsTableContainer"></div>
+        </div>
+      </section>
+
+      <section class="card card-wide">
+        <div class="card-header">
+          <h2>Classement</h2>
+        </div>
+        <div class="card-body">
+          <div id="leaderboardContainer"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <a href="index.html" class="link-muted">← Retour à l’accueil</a>
+    </footer>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

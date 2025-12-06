@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Joueur - Quiz Multijoueur</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="app-body">
+  <div class="app-container">
+    <header class="app-header">
+      <h1>Espace Joueur</h1>
+      <p>Rejoignez une partie avec le code fourni par l’animateur.</p>
+    </header>
+
+    <main class="app-main player-layout">
+      <section class="card">
+        <div class="card-header">
+          <h2>Rejoindre une partie</h2>
+        </div>
+        <div class="card-body form-grid">
+          <div class="form-field">
+            <label for="gameCode" class="label">Code de la partie</label>
+            <input id="gameCode" class="input" placeholder="Ex : ABC123" />
+          </div>
+          <div class="form-field">
+            <label for="playerName" class="label">Votre prénom / pseudo</label>
+            <input id="playerName" class="input" placeholder="Ex : Sara" />
+          </div>
+          <button id="joinBtn" class="btn btn-primary">Rejoindre</button>
+          <p id="joinStatus" class="status-text"></p>
+        </div>
+      </section>
+
+      <section class="card card-wide">
+        <div class="card-header">
+          <h2>Question en cours</h2>
+        </div>
+        <div class="card-body">
+          <div id="question" class="question-title question-player">En attente d’une question…</div>
+          <div id="choices" class="choices-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <a href="index.html" class="link-muted">← Retour à l’accueil</a>
+    </footer>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="js/player.js"></script>
+</body>
+</html>

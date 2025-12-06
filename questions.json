@@ -1,0 +1,135 @@
+[
+  {
+    "id": 1,
+    "question": "Quelle est la capitale du Maroc ?",
+    "choices": ["Casablanca", "Rabat", "Fès", "Marrakech"],
+    "correctIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "Quel est le plus haut sommet du Maroc ?",
+    "choices": ["Mgoun", "Oukaïmeden", "Toubkal", "Bou Iblane"],
+    "correctIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Quelle ville est connue comme la capitale économique du Maroc ?",
+    "choices": ["Rabat", "Agadir", "Fès", "Casablanca"],
+    "correctIndex": 3
+  },
+  {
+    "id": 4,
+    "question": "Quel pays a accueilli la Coupe du Monde de football en 2022 ?",
+    "choices": ["Brésil", "Qatar", "Russie", "USA"],
+    "correctIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "Quel pays est actuellement le plus peuplé du monde (2024) ?",
+    "choices": ["Inde", "Chine", "États-Unis", "Indonésie"],
+    "correctIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "Quel océan est le plus vaste du monde ?",
+    "choices": ["Atlantique", "Pacifique", "Indien", "Arctique"],
+    "correctIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Quel fleuve traverse l'Égypte ?",
+    "choices": ["Niger", "Congo", "Nil", "Zambèze"],
+    "correctIndex": 2
+  },
+  {
+    "id": 8,
+    "question": "Quel est le plus grand désert chaud du monde ?",
+    "choices": ["Gobi", "Kalahari", "Arabie", "Sahara"],
+    "correctIndex": 3
+  },
+  {
+    "id": 9,
+    "question": "Quel pays africain a intégré récemment les BRICS (2024) ?",
+    "choices": ["Algérie", "Égypte", "Nigeria", "Kenya"],
+    "correctIndex": 1
+  },
+  {
+    "id": 10,
+    "question": "Quel organe permet la respiration ?",
+    "choices": ["Le cœur", "Le foie", "Les poumons", "Les reins"],
+    "correctIndex": 2
+  },
+  {
+    "id": 11,
+    "question": "Quel est le groupe sanguin universel donneur ?",
+    "choices": ["A+", "B+", "O-", "AB+"],
+    "correctIndex": 2
+  },
+  {
+    "id": 12,
+    "question": "Quel nutriment apporte le plus d'énergie ?",
+    "choices": ["Protéines", "Lipides", "Glucides", "Vitamines"],
+    "correctIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "Comment appelle-t-on une maladie causée par un virus ?",
+    "choices": ["Virale", "Chimique", "Hormonale", "Génétique"],
+    "correctIndex": 0
+  },
+  {
+    "id": 14,
+    "question": "Quel pays compte le plus de fusées envoyées dans l'espace aujourd'hui ?",
+    "choices": ["Russie", "Chine", "États-Unis", "Inde"],
+    "correctIndex": 2
+  },
+  {
+    "id": 15,
+    "question": "Où se situe le mont Everest ?",
+    "choices": ["Népal", "Inde", "Chine", "Bhoutan"],
+    "correctIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "Quel est l’océan qui borde le Maroc ?",    
+    "choices": ["Atlantique", "Indien", "Arctique", "Pacifique"],
+    "correctIndex": 0
+  },
+  {
+    "id": 17,
+    "question": "Quel est l'organe responsable du pompage
+[
+  {
+    "id": 1,
+    "question": "Quelle est la capitale du Maroc ?",
+    "choices": [
+      "Casablanca",
+      "Rabat",
+      "Marrakech",
+      "Fès"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 2,
+    "question": "Combien font 7 × 8 ?",
+    "choices": [
+      "48",
+      "54",
+      "56",
+      "64"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 3,
+    "question": "Quel est le plus grand océan du monde ?",
+    "choices": [
+      "Atlantique",
+      "Pacifique",
+      "Arctique",
+      "Indien"
+    ],
+    "correctIndex": 1
+  }
+]
